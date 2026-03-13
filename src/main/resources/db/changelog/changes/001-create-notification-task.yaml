@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-empty-for-start
+      author: temp
+      changes:
+        - sql:
+            sql: SELECT 1;   # пустая операция, чтобы changelog прошёл
